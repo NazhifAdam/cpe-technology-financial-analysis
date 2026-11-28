@@ -1,10 +1,10 @@
-#CPE Technology Berhad - Financial Analysis & Valuation
+# CPE Technology Berhad - Financial Analysis & Valuation
 About This Project
 This is an independent learning project analysing CPE Technology Berhad's historical financial performance, financial position and potential future performance.
 
 The project was developed to strengthen my practical skills in financial analysis, Python, data analytics, financial modelling and business intelligence by applying them to a real Malaysian listed company.
 
-#Project Objectives
+# Project Objectives
 The project aims to:
 
 Analyse historical revenue, profitability and financial performance
@@ -15,7 +15,7 @@ Build Bear, Base and Bull scenarios
 Explore company valuation using valuation multiples and Discounted Cash Flow (DCF)
 Present financial insights through charts and Power BI
 
-#Tools Used
+# Tools Used
 Python
 Pandas
 Matplotlib
@@ -23,7 +23,7 @@ Microsoft Excel
 Power BI
 Jupyter Notebook
 
-#Analysis Workflow
+# Analysis Workflow
 Financial Data
 ↓
 Data Cleaning & Preparation
@@ -40,7 +40,7 @@ Valuation Analysis
 ↓
 Power BI Dashboard
 
-#Project Scope
+# Project Scope
 The analysis includes:
 Revenue and growth analysis
 Profitability analysis
@@ -58,7 +58,7 @@ AI tools were used as a learning and development assistant during this project, 
 
 AI-generated suggestions were not treated as final analysis automatically. I reviewed the calculations, assumptions, code and outputs as part of my learning process.
 
-#Important Note
+# Important Note
 This project is for educational and portfolio purposes only. It does not constitute investment advice or a recommendation to buy or sell CPE Technology Berhad securities.
 
 The forecasts and valuation outputs are based on assumptions made for learning purposes and should not be interpreted as professional investment research.
