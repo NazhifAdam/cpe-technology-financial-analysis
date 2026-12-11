@@ -1,0 +1,4 @@
+Scenario,WACC_Percent,Terminal_Growth_Percent,WC_Ratio_Percent,FY2027_FCFF,FY2029_FCFF,Enterprise_Value,Equity_Value,Fair_Value_Per_Share,Upside_Downside_Percent
+Bear,11.0,2.0,59.08,-76.1,10.02,25.62,226.64,0.34,-70.9
+Base,10.0,3.0,50.0,-76.22,28.92,289.6,490.62,0.73,-37.0
+Bull,9.0,4.0,40.0,-51.99,38.01,614.87,815.89,1.22,4.77
